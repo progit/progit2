@@ -1,0 +1,40 @@
+{
+    "initial_state": {
+        "head": "ref: refs/heads/main",
+        "objects_exists": true,
+        "refs_exists": true,
+        "index_exists": false,
+        "main_branch_exists": false,
+        "working_tree_status": ""
+    },
+    "commit_ids": {
+        "A": "edae18d32d1fff2ffff02346738151ce5799b4e6",
+        "B": "73d5e3f3a729f4b2073230024eb2bfbb54535dd2",
+        "C": "55295b8e6f5dd567c2e3667966d0632bd1717c17"
+    },
+    "commit_parents": {
+        "A": [],
+        "B": [
+            "edae18d32d1fff2ffff02346738151ce5799b4e6"
+        ],
+        "C": [
+            "73d5e3f3a729f4b2073230024eb2bfbb54535dd2"
+        ]
+    },
+    "branches": {
+        "main": "55295b8e6f5dd567c2e3667966d0632bd1717c17",
+        "topic": "73d5e3f3a729f4b2073230024eb2bfbb54535dd2"
+    },
+    "current_branch": "main",
+    "commit_count": 3,
+    "tracked_files": [
+        "notes.txt",
+        "todo.txt"
+    ],
+    "final_working_tree_status": "",
+    "authors": {
+        "A": "Course Student\tstudent@example.invalid",
+        "B": "Course Student\tstudent@example.invalid",
+        "C": "Course Student\tstudent@example.invalid"
+    }
+}

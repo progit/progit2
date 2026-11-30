@@ -1,0 +1,40 @@
+{
+    "initial_state": {
+        "head": "ref: refs/heads/main",
+        "index_exists": false,
+        "main_branch_exists": false
+    },
+    "commit_count": 3,
+    "commit_order": [
+        "A",
+        "B",
+        "C"
+    ],
+    "branch_positions": {
+        "main": "C",
+        "topic": "B"
+    },
+    "commit_parents": {
+        "A": [],
+        "B": [
+            "A"
+        ],
+        "C": [
+            "B"
+        ]
+    },
+    "current_branch": "main",
+    "files_at_commits": {
+        "A:notes.txt": "alpha\n",
+        "B:notes.txt": "alpha\nbeta\n",
+        "C:notes.txt": "alpha\nbeta\n",
+        "C:todo.txt": "one\n"
+    },
+    "author": "Course Student",
+    "email": "student@example.invalid",
+    "tracked_files": [
+        "notes.txt",
+        "todo.txt"
+    ],
+    "final_working_tree_clean": true
+}
