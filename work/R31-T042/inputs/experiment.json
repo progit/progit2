@@ -1,0 +1,30 @@
+{
+    "branch": "main",
+    "author": "Course Student",
+    "email": "student@example.invalid",
+    "commits": [
+        {
+            "id": "A",
+            "message": "A: add notes",
+            "files": {
+                "notes.txt": "alpha\n"
+            }
+        },
+        {
+            "id": "B",
+            "message": "B: append beta",
+            "files": {
+                "notes.txt": "alpha\nbeta\n"
+            }
+        },
+        {
+            "id": "C",
+            "message": "C: add todo",
+            "files": {
+                "notes.txt": "alpha\nbeta\n",
+                "todo.txt": "one\n"
+            }
+        }
+    ],
+    "topic_branch_points_to": "B"
+}
