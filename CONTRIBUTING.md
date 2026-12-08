@@ -1,44 +1,44 @@
-# Contributing to Pro Git (2nd Edition)
+# Közreműködés a Pro Githez (2. kiadás)
 
-## Licensing your work to us
+## Munkájának licencelése számunkra
 
-When you open a pull request, you agree to provide your work under the [project license](LICENSE.asc).
-Also, you agree to grant such license of your work as is required for the purposes of future print editions to @ben and @schacon.
-Should your changes appear in a printed edition, you'll be included in the [contributors list](book/contributors.asc).
+Húzási kérelem (pull request) megnyitásakor elfogadja, hogy a munkáját a [projekt licence](LICENSE.asc) szerint bocsátja rendelkezésre.
+Továbbá hozzájárul ahhoz, hogy munkájára olyan licencet biztosítson @ben és @schacon számára, amely a jövőbeli nyomtatott kiadásokhoz szükséges.
+Amennyiben módosításai megjelennek egy nyomtatott kiadásban, szerepelni fog a [közreműködők listájában](book/contributors.asc).
 
-## Signaling an Issue
+## Hibák bejelentése
 
-Search for similar issues, before creating a new issue.
+Új hibajegy nyitása előtt kérjük, keressen rá a hasonló problémákra.
 
-Also, if this issue has been spotted on the git-scm.com site, cross-check that the issue is present in the pdf version.
-The issue may have already been corrected in the source files, but not yet deployed to the git-scm.com site.
+Továbbá, ha a hibát a git-scm.com oldalon észlelte, kérjük, ellenőrizze, hogy a probléma a forrásfájlokban is fennáll-e.
+Lehetséges, hogy a hibát a forrásfájlokban már javították, de a git-scm.com oldalra még nem telepítették.
 
-## Small Corrections
+## Kisebb javítások
 
-Errata and basic clarifications will be accepted if we agree that they improve the content.
-You can also open an issue so that we can discuss how or if the issue needs to be addressed.
+A hibajavításokat és alapvető pontosításokat szívesen fogadjuk, amennyiben azok javítják a tartalmat.
+Nyithat egy hibajegyet is, hogy megbeszélhessük, hogyan és szükséges-e kezelni az adott kérdést.
 
-If you've never done this before, the [flow guide](https://docs.github.com/en/get-started/quickstart/github-flow) might be useful.
+Ha korábban még nem csinált ilyet, a [GitHub munkafolyamat útmutató](https://docs.github.com/en/get-started/quickstart/github-flow) hasznos lehet.
 
-## Large Rewrites
+## Jelentős átfogalmazások
 
-Open an issue for discussion before you start.
-A large rewrite tends to be very subjective, often only clarifying things for a small amount of readers.
-Professional copy editors have already reviewed this content multiple times.
-It's unlikely that your prose is going to be *so* much better that it's worth changing large portions of text.
+Mielőtt elkezdené, nyisson egy hibajegyet az egyeztetéshez.
+A nagyobb átfogalmazások általában nagyon szubjektívek, és gyakran csak kevés olvasó számára hoznak tisztázást.
+A szöveget hivatásos lektorok és szerkesztők már többször átnézték.
+Nem valószínű, hogy az átfogalmazás annyival jobb lesz, hogy megérné a szöveg nagy részeit átírni.
 
-## Figures
+## Ábrák
 
-The images in this book are generated using [Sketch 3](https://www.sketch.com/), with the [included sketchbook file](diagram-source/progit.sketch).
+A könyvben szereplő képek a [Sketch 3](https://www.sketch.com/) segítségével készültek, a mellékelt [vázlatfájl](diagram-source/progit.sketch) használatával.
 
-To create a figure:
+Ábra készítéséhez:
 
-1. Add a page to the sketchbook.
-Use the included symbols wherever possible.
-2. Add a "slice" to your page.
-Name the slice so that it matches the destination PNG filename, relative from the root of the source directory.
-3. Set your slice to export at "800w".
+1. Adjon hozzá egy oldalt a vázlathoz.
+Ahol lehetséges, használja a beépített szimbólumokat.
+2. Adjon egy "szeletet" (slice) az oldalhoz.
+Nevezze el a szeletet úgy, hogy az egyezzen a cél PNG-fájlnévvel a forráskönyvtár gyökeréhez viszonyítva.
+3. Állítsa be a szelet exportálási szélességét "800w"-re.
 
-## Translations
+## Fordítások
 
-If you want to contribute to translating Pro Git into your language, take a look at [TRANSLATING.md](TRANSLATING.md).
+Ha szeretne hozzájárulni a Pro Git magyar nyelvre fordításához vagy más nyelvekhez, tekintse meg a [TRANSLATING.md](TRANSLATING.md) fájlt.

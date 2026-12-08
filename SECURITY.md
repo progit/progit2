@@ -1,5 +1,5 @@
-## Biztonsági probléma jelentése
+## Biztonsági probléma bejelentése
 
-Amennyiben bármilyen biztonsági problémát vagy sebezhetőséget talál, kérjük, küldje el a jelentését e-mailben a következő címre: [ben@straub.cc](mailto:ben@straub.cc).
+Ha bármilyen biztonsági problémát vagy sebezhetőséget észlel, kérjük, küldjön e-mailt a [ben@straub.cc](mailto:ben@straub.cc) címre a jelentésével.
 
-Ne nyisson problémát a `progit/progit2` tárolóban, és ne vitassa meg nyilvánosan a sebezhetőséget.
+Kérjük, ne nyisson hibajegyet a `progit/progit2` tárolóban, és ne tárgyalja a sebezhetőséget nyilvánosan.
