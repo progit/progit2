@@ -1,5 +1,5 @@
-## Reporting a security issue
+## Biztonsági probléma bejelentése
 
-If you find any security issue or vulnerability, please email [ben@straub.cc](mailto:ben@straub.cc) with your report.
+Ha bármilyen biztonsági problémát vagy sebezhetőséget észlel, kérjük, küldjön e-mailt a [ben@straub.cc](mailto:ben@straub.cc) címre a jelentésével.
 
-Do not open a issue on the `progit/progit2` repository or discuss the vulnerability in public.
+Kérjük, ne nyisson hibajegyet a `progit/progit2` tárolóban, és ne tárgyalja a sebezhetőséget nyilvánosan.
