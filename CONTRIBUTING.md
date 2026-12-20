@@ -8,7 +8,7 @@ Should your changes appear in a printed edition, you'll be included in the [cont
 
 ## Signaling an Issue
 
-Search for similar issues, before creating a new issue.
+Before reporting an issue, search the issue tracker for similar reports and avoid creating a duplicate.
 
 Also, if this issue has been spotted on the git-scm.com site, cross-check that the issue is present in the pdf version.
 The issue may have already been corrected in the source files, but not yet deployed to the git-scm.com site.
@@ -16,7 +16,7 @@ The issue may have already been corrected in the source files, but not yet deplo
 ## Small Corrections
 
 Errata and basic clarifications will be accepted if we agree that they improve the content.
-You can also open an issue so that we can discuss how or if the issue needs to be addressed.
+You can also open an issue report so that we can discuss whether and how to address the problem.
 
 If you've never done this before, the [flow guide](https://docs.github.com/en/get-started/quickstart/github-flow) might be useful.
 
